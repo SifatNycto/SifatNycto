@@ -6,7 +6,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=34&duration=3000&pause=999999&color=58A6FF&vCenter=true&repeat=false&width=700&lines=Hi+%F0%9F%91%8B+I'm+Mehedi+Hasan+Sifat" />
 </p>
 
-### 💻 Competitive Programmer • Algorithmic Problem Solver • Tech Freak
+### 🧑‍💻 Competitive Programmer • Algorithmic Problem Solver • Tech Freak
 ```cpp
 while (alive) {
     learn();
