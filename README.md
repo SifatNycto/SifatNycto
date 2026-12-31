@@ -47,13 +47,23 @@ while (alive) {
 
 | Project | Description |
 |:---|:---|
-| 🤖 [Jarvis](https://github.com/SifatNycto/Jarvis) | Personal voice assistant built with Python |
-| 🎮 [XanderCross - Game Hub](https://github.com/SifatNycto/XanderCross) | Game launcher and management application |
-| 🏦 [Banking System](https://github.com/SifatNycto/mini-projects-lab/tree/main/banking-system) | Console-based banking management system developed in C |
-| 🎓 [CGPA Calculator](https://github.com/SifatNycto/mini-projects-lab/tree/main/cgpa-calculator) | Academic utility for calculating CGPA and academic performance |
-| 🔢 [Number Guessing Game](https://github.com/SifatNycto/mini-projects-lab/tree/main/number-guessing-game) | Interactive command-line game built for programming practice |
-| ✊ [Rock-Paper-Scissors Game](https://github.com/SifatNycto/mini-projects-lab/tree/main/rock-paper-scissors) | Classic game implementation demonstrating programming fundamentals |
-| 🚗 [Gesture Controlled Car](https://github.com/SifatNycto/gesture-controlled-car) | Arduino-based electrical car project developed in C++ |
+| 🧬 [ALGO DNA](https://github.com/SifatNycto/algodna) · [Live app](https://algodna.vercel.app) | Competitive programming practice tracker with progress insights, topic analysis, and a personalized practice roadmap. |
+| 🤖 [Jarvis](https://github.com/SifatNycto/Jarvis) | Modular Python personal assistant with text and voice interfaces, LLM integrations, tools, reminders, and an optional local web HUD. |
+| 🗄️ [HashQL](https://github.com/SifatNycto/HashQL) | C++ command-line database prototype with SQL-inspired commands and persistent CSV-based storage. |
+| 🚀 [ORBITFORGE](https://github.com/SifatNycto/orbitforge) | Browser-based space mission design simulator featuring spacecraft configuration, engineering constraints, and interactive 3D visualization. |
+| 🎮 [XanderCross - Game Hub](https://github.com/SifatNycto/XanderCross) | C++ terminal game hub built with OOP, featuring number guessing and rock-paper-scissors games. |
+| 💻 [Portfolio](https://github.com/SifatNycto/portfolio) | Personal portfolio website built with Next.js and TypeScript. |
+| 🚗 [Gesture Controlled Car](https://github.com/SifatNycto/gesture-controlled-car) | Arduino robot car controlled by hand gestures using an MPU6050 sensor and wireless NRF24L01 modules. |
+| 🧠 [Code_Problems](https://github.com/SifatNycto/Code_Problems) | C++ competitive programming solutions and algorithmic problem-solving practice. |
+
+### More Projects
+
+| Project | Description |
+|:---|:---|
+| 🏦 [Banking System](https://github.com/SifatNycto/mini-projects-lab/tree/main/banking-system) | Console-based banking management system developed in C and C++. |
+| 🎓 [CGPA Calculator](https://github.com/SifatNycto/mini-projects-lab/tree/main/cgpa-calculator) | Academic utility for calculating CGPA and academic performance. |
+| 🔢 [Number Guessing Game](https://github.com/SifatNycto/mini-projects-lab/tree/main/number-guessing-game) | Interactive command-line game built for programming practice. |
+| ✊ [Rock-Paper-Scissors Game](https://github.com/SifatNycto/mini-projects-lab/tree/main/rock-paper-scissors) | Classic game implementation demonstrating programming fundamentals. |
 
 ---
 
@@ -116,14 +126,10 @@ while (alive) {
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Contribution Streak
 
 <p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=SifatNycto&show_icons=true&theme=tokyonight" alt="GitHub stats" />
-  <br />
   <img src="https://streak-stats.demolab.com/?user=SifatNycto&theme=github_dark" alt="GitHub contribution streak" />
-  <br />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SifatNycto&layout=compact&theme=github_dark" alt="Top languages" />
 </p>
 
 ---
