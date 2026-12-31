@@ -126,9 +126,11 @@ while (alive) {
 
 ---
 
-## 📊 GitHub Contribution Streak
+## 📊 GitHub Statistics
 
 <p align="center">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=SifatNycto&layout=compact&theme=github_dark" alt="Most used programming languages on GitHub" />
+  <br />
   <img src="https://streak-stats.demolab.com/?user=SifatNycto&theme=github_dark" alt="GitHub contribution streak" />
 </p>
 
